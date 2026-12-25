@@ -13,3 +13,11 @@ This file maintains the inventory details of the PMO Office.
 
 ## Notes
 This inventory file is maintained as part of the DevOps Module 3 Git Lab.
+## Inventory Update
+
+The inventory records were reviewed and updated from the local Linux virtual machine.
+
+| Item ID | Item Name | Quantity | Status |
+|---------|-----------|----------|--------|
+| INV004 | Mouse | 12 | Available |
+| INV005 | Headset | 6 | Available |

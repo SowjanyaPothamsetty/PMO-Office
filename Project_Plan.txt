@@ -1,0 +1,13 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: PMO Office Inventory Management
+Project Objective: Maintain and track office inventory using Git and GitHub.
+
+Project Activities:
+- Maintain inventory records.
+- Track equipment availability.
+- Update project documentation.
+- Commit changes using Git.
+- Synchronize updates with GitHub.
+
+Project Status: In Progress
